@@ -1,0 +1,66 @@
+.holeholeblock{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 90px;
+}.holeblock{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    border-radius:  20px;
+    background:linear-gradient( 135deg, #ff1c24,#1cef7e,#ffffff, #1cef7e,#ff1c24);
+    padding: 20px;
+   border: 2px solid black;
+   box-shadow: 0 0 10px black;
+ 
+}
+body{
+    background:linear-gradient( 360deg, #1c49ff,#f1fa3d,#ffffff,#f1fa3d,#1c49ff);
+}
+
+.img1{
+    height: 170px;
+    width: 170px;
+    border-radius: 100px;
+    animation: rotate 20s linear infinite;
+    border: 30px;
+    border-color: black;
+    border: 4px solid rgb(0, 0, 0);
+}
+
+@keyframes rotate {
+    from{ transform: rotate(0deg);}
+    to{ transform: rotate(360deg);}
+}
+#audio{
+    width:250px;
+}
+.btns{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+@media all and (max-width:1024px){
+    .holeholeblock{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .btns{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap:5px;
+    }
+    .holeblock{
+        
+    }
+
+}
